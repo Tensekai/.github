@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/tensekai-mark.png" width="160" alt="Tensekai">
+  <img src="https://raw.githubusercontent.com/Tensekai/.github/main/profile/assets/tensekai-mark.png" width="160" alt="Tensekai">
   <h1>TENSEKAI</h1>
   <p>転世界</p>
   <h3>Another World. Another Level of Performance.</h3>
